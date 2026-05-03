@@ -1,0 +1,77 @@
+.tasks-container {
+  padding: 30px;
+  color: white;
+}
+
+.add-box {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* ICON */
+.status-icon {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.done { background: #22c55e; }
+.progress { background: #facc15; }
+.todo { border: 2px solid #9ca3af; }
+
+/* CONTENT */
+.task-content {
+  flex: 1;
+}
+
+.task-title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.strike {
+  text-decoration: line-through;
+}
+
+/* PRIORITY */
+.priority {
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.low { background: #065f46; color: #34d399; }
+.medium { background: #78350f; color: #facc15; }
+.high { background: #7f1d1d; color: #f87171; }
+
+/* STATUS */
+.done-text { color: #22c55e; }
+.progress-text { color: #facc15; }
+.todo-text { color: #9ca3af; }
+
+/* DUE */
+.overdue { color: red; }
+.due { color: #9ca3af; }
+
+/* DELETE */
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}

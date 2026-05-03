@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  background: #0b1220;
+  color: white;
+  font-family: Arial;
+}
+
+.app {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #111827;
+  padding: 20px;
+}
+
+.dashboard {
+  flex: 1;
+  padding: 30px;
+}
